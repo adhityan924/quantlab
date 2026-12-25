@@ -1,0 +1,36 @@
+.lab{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+.lab .board{padding:16px 20px 12px}
+.board h2{font-size:16px;margin-bottom:2px}
+.board .scroll{margin:14px -8px 10px}
+.board td,.board th{padding:8px}
+.board td:first-child,.board th:first-child{padding-left:8px}
+.board td:last-child,.board th:last-child{padding-right:8px}
+.board th{font-size:12px}
+.board tr.chosen{background:#18243a}
+.board tbody tr:hover{background:#192338}
+.board tbody tr{cursor:pointer}
+.board td button{display:inline-flex;gap:8px;background:none;font-weight:520;padding:2px;border:0}
+.board td button i{width:8px;height:8px;border-radius:50%}
+.board td:nth-child(2){font-weight:610}
+.board th.forest{text-align:center}
+.forest{width:25%;min-width:140px}
+.whisker{position:relative;height:20px;background:linear-gradient(90deg,transparent 49.7%,#667693 49.7% 50.3%,transparent 50.3%)}
+.whisker i,.whisker b{position:absolute;display:block;top:9px;border-radius:4px;height:3px;opacity:.7}
+.whisker b{top:6px;width:9px;height:9px;opacity:1;transform:translateX(-50%);box-shadow:0 0 0 2px #131b28}
+.caption small{font-size:12px}
+.lab-detail{grid-template-columns:1.15fr 1fr}
+.lab-detail p{margin:8px 0}
+.folds{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:16px 0}
+.folds>div{display:grid;gap:4px;text-align:center;background:#0c1018;padding:8px 2px;border-radius:7px;border:1px solid var(--edge);font-size:14px}
+.cal svg{display:block;width:100%;height:164px;margin:4px auto;font-size:12px;fill:#91a3c5}
+.legend{margin:12px 0;color:#b4c3dc;font-size:14px}
+.replay{position:relative}
+.replay svg{display:block;width:100%;height:186px}
+.replay input{position:absolute;inset:0;width:100%;height:100%;margin:0;cursor:crosshair;opacity:0}
+.replay:focus-within{outline:2px solid var(--blue)}
+.ledger details{margin-top:12px;border-top:1px solid var(--edge);padding-top:8px}
+.rerun details{width:100%}
+@media(max-width:1190px){.top nav{gap:3px}.top nav button{padding:8px}}
+@media(max-width:1040px){.top nav .icon{display:none}.board .push{margin:0}.lab .board{padding:12px}.lab-detail{grid-template-columns:1fr}}
+@media(max-width:660px){.lab .board .switch{width:100%;overflow:auto}.lab .board .switch button{padding:4px 8px;flex:1}.lab .row .push{margin-left:0}.lab .board .scroll{margin:8px 0}.board td,.board th{padding:8px}.board td:first-child,.board th:first-child{position:sticky;left:0;background:#10141d;z-index:1;box-shadow:1px 0 #263244;padding-left:0}.board tr.chosen td:first-child{background:#18243a}.folds{grid-template-columns:1fr 1fr}.top nav{gap:0}.top nav button{padding:8px 4px;white-space:nowrap;font-size:12px}}
+@media(max-width:369px){.top nav button{font-size:12px;padding:8px 2px}.top nav{flex-wrap:nowrap}}
